@@ -1,3 +1,5 @@
+# THIS IS JUST A POC
+
 # Pre requisites:
 
 Ensure that in your `pg_hba.conf` file you have given proper permissions so that you terminal can access the postgres server while running command 2 below.
