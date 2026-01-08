@@ -1,4 +1,4 @@
-# THIS IS JUST A POC
+# Database Activity Monitoring Tool - Working Prototype
 
 # Pre requisites:
 
